@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog Teknologi Pintar</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin:0; padding:0; font-family: 'Inter', sans-serif; }
+    body { background-color:#f9f9f9; color:#333; line-height:1.6; }
+    header { background-color:#4CAF50; color:#fff; padding:1rem 2rem; }
+    header nav a { color:#fff; margin-right:1rem; text-decoration:none; font-weight:600; }
+    .hero { text-align:center; padding:3rem 1rem; background-color:#e8f5e9; }
+    .hero h1 { font-size:2.5rem; margin-bottom:0.5rem; }
+    .hero p { font-size:1.2rem; color:#555; }
+    main { display:flex; flex-wrap:wrap; padding:2rem; gap:2rem; justify-content:center; }
+    .posts { display:flex; flex-wrap:wrap; gap:2rem; justify-content:center; flex:3; }
+    .post { background:#fff; border-radius:8px; box-shadow:0 2px 6px rgba(0,0,0,0.1); width:300px; overflow:hidden; transition:transform 0.2s; }
+    .post:hover { transform:translateY(-5px); }
+    .post img { width:100%; height:180px; object-fit:cover; }
+    .post-content { padding:1rem; }
+    .post-content h3 { margin-bottom:0.5rem; font-size:1.2rem; }
+    .post-content p { color:#555; font-size:0.95rem; margin-bottom:0.5rem; }
+    .share { margin-top:0.5rem; }
+    .share a { text-decoration:none; color:#4CAF50; margin-right:0.5rem; font-size:0.9rem; }
+    aside { flex:1 1 200px; max-width:250px; padding:1rem; background:#fff; border-radius:8px; box-shadow:0 2px 6px rgba(0,0,0,0.1); height:fit-content; }
+    footer { text-align:center; padding:1rem; margin-top:2rem; background-color:#4CAF50; color:#fff; }
+    @media(max-width:900px){ main { flex-direction:column; align-items:center; } aside { max-width:90%; margin-top:2rem; } }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Kategori</a>
+      <a href="#">Tentang</a>
+      <a href="#">Kontak</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Blog Teknologi Pintar</h1>
+    <p>Tempatnya artikel teknologi terbaru dan tips pintar sehari-hari!</p>
+  </section>
+
+  <main>
+    <div class="posts">
+      <div class="post">
+        <img src="https://picsum.photos/id/1011/300/180" alt="Artikel 1">
+        <div class="post-content">
+          <h3>5 Gadget Terbaru 2026</h3>
+          <p>Simak lima gadget paling canggih yang wajib kamu punya tahun ini.</p>
+          <div class="share"><a href="#">Share</a> <a href="#">Affiliate</a></div>
+        </div>
+      </div>
+      <div class="post">
+        <img src="https://picsum.photos/id/1025/300/180" alt="Artikel 2">
+        <div class="post-content">
+          <h3>Tips Internet Aman</h3>
+          <p>Cara melindungi data pribadi saat online, mudah dan efektif.</p>
+          <div class="share"><a href="#">Share</a> <a href="#">Affiliate</a></div>
+        </div>
+      </div>
+      <div class="post">
+        <img src="https://picsum.photos/id/1044/300/180" alt="Artikel 3">
+        <div class="post-content">
+          <h3>Review Laptop Gaming</h3>
+          <p>Inilah laptop gaming terbaik dengan harga terjangkau tahun ini.</p>
+          <div class="share"><a href="#">Share</a> <a href="#">Affiliate</a></div>
+        </div>
+      </div>
+      <div class="post">
+        <img src="https://picsum.photos/id/1062/300/180" alt="Artikel 4">
+        <div class="post-content">
+          <h3>Software Wajib Install</h3>
+          <p>Software gratis dan premium yang harus ada di PC kamu.</p>
+          <div class="share"><a href="#">Share</a> <a href="#">Affiliate</a></div>
+        </div>
+      </div>
+      <div class="post">
+        <img src="https://picsum.photos/id/1074/300/180" alt="Artikel 5">
+        <div class="post-content">
+          <h3>Tips Efisien Bekerja di Laptop</h3>
+          <p>Rahasia produktif tanpa harus lembur, wajib dicoba!</p>
+          <div class="share"><a href="#">Share</a> <a href="#">Affiliate</a></div>
+        </div>
+      </div>
+    </div>
+
+    <aside>
+      <h3>Tentang Blog</h3>
+      <p>Blog Teknologi Pintar membahas gadget terbaru, software, tips produktif, dan info teknologi menarik lainnya. Cocok untuk pembaca yang ingin update cepat dan cerdas.</p>
+      <h3>Kategori</h3>
+      <ul>
+        <li>Gadget</li>
+        <li>Software</li>
+        <li>Tips & Trik</li>
+        <li>Review</li>
+      </ul>
+    </aside>
+  </main>
+
+  <footer>
+    &copy; 2026 Blog Teknologi Pintar. All rights reserved.
+  </footer>
+</body>
+</html>
